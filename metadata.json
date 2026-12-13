@@ -1,0 +1,6 @@
+{
+  "name": "بيان — مساعد الذكاء الاصطناعي",
+  "description": "أداة محادثة ذكية متكاملة تدعم المحادثات المتعددة، البحث المباشر على الويب، تحليل الصور، وكتابة الأكواد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
